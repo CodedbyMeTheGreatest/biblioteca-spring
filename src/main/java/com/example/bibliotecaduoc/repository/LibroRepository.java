@@ -64,6 +64,7 @@ public class LibroRepository {
             if(listaLibros.get(i).getId() == lib.getId()) {
                 id = lib.getId();
                 idPosicion = 1;
+                break;
             }
         }
 

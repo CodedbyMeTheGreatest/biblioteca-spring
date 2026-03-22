@@ -37,9 +37,10 @@ public class LibroService {
         return "producto eliminado";
     }
 
+    /*
     public int totalLibros() {
         return libroRepository.obtenerLibros().size();
-    }
+    }*/
 
     public int totalLibrosV2() {
         return libroRepository.totalLibros();
